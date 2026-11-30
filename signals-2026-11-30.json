@@ -1,0 +1,149 @@
+[
+  {
+    "symbol": "011200.KS",
+    "name": "HMM",
+    "market": "KOSPI",
+    "currency": "KRW",
+    "date": "2026-11-27",
+    "close": 22400,
+    "aligned": true,
+    "disparity20": 101.9,
+    "fromHighPct": -5.9,
+    "volRatio": 0.61,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "003490.KS",
+    "name": "대한항공",
+    "market": "KOSPI",
+    "currency": "KRW",
+    "date": "2026-11-27",
+    "close": 30150,
+    "aligned": false,
+    "disparity20": 98,
+    "fromHighPct": -8.5,
+    "volRatio": 0.67,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "012750.KS",
+    "name": "에스원",
+    "market": "KOSPI",
+    "currency": "KRW",
+    "date": "2026-11-27",
+    "close": 102200,
+    "aligned": true,
+    "disparity20": 101.5,
+    "fromHighPct": -5,
+    "volRatio": 0.91,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "020560.KS",
+    "name": "아시아나항공",
+    "market": "KOSPI",
+    "currency": "KRW",
+    "date": "2026-11-27",
+    "close": 8050,
+    "aligned": false,
+    "disparity20": 97.6,
+    "fromHighPct": -10.5,
+    "volRatio": 0.36,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "006280.KS",
+    "name": "녹십자",
+    "market": "KOSPI",
+    "currency": "KRW",
+    "date": "2026-11-27",
+    "close": 131400,
+    "aligned": false,
+    "disparity20": 98.3,
+    "fromHighPct": -9.6,
+    "volRatio": 0.69,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "086450.KQ",
+    "name": "동국제약",
+    "market": "KOSDAQ",
+    "currency": "KRW",
+    "date": "2026-11-27",
+    "close": 25400,
+    "aligned": true,
+    "disparity20": 103,
+    "fromHighPct": -5.2,
+    "volRatio": 0.97,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "092870.KQ",
+    "name": "엑시콘",
+    "market": "KOSDAQ",
+    "currency": "KRW",
+    "date": "2026-11-27",
+    "close": 52400,
+    "aligned": false,
+    "disparity20": 99.4,
+    "fromHighPct": -21.8,
+    "volRatio": 0.73,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  }
+]
