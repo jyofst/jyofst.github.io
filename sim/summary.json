@@ -12,8 +12,8 @@
   "totalPnlUsd": -1994.6,
   "byReason": {
     "DATA_GAP": {
-      "trades": 87,
-      "pnlUsd": -847.47
+      "trades": 88,
+      "pnlUsd": -857.39
     },
     "TIME": {
       "trades": 129,
@@ -26,10 +26,6 @@
     "STOP_LOSS": {
       "trades": 1,
       "pnlUsd": -87
-    },
-    "DATA_END": {
-      "trades": 1,
-      "pnlUsd": -9.92
     }
   },
   "bySymbol": {
