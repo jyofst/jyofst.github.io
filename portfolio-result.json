@@ -8,41 +8,41 @@
       "정배열 + 반등 양봉"
     ]
   },
-  "startDate": "2026-03-31",
-  "endDate": "2026-11-27",
+  "startDate": "2026-04-01",
+  "endDate": "2026-12-01",
   "symbols": 350,
   "variants": [
     {
       "name": "기본 규칙",
       "stats": {
-        "endingEquity": 7023447,
-        "returnPct": -29.77,
-        "maxDrawdownPct": -44.84,
-        "trades": 324,
-        "winRatePct": 35.2,
-        "avgNetPct": -1,
+        "endingEquity": 6584679,
+        "returnPct": -34.15,
+        "maxDrawdownPct": -47.52,
+        "trades": 338,
+        "winRatePct": 35.5,
+        "avgNetPct": -1.11,
         "avgInvestedPct": 51.5,
-        "skippedFull": 1429,
+        "skippedFull": 1420,
         "openAtEnd": 8
       }
     },
     {
       "name": "정배열 + 반등 양봉",
       "stats": {
-        "endingEquity": 9226967,
-        "returnPct": -7.73,
-        "maxDrawdownPct": -19.83,
+        "endingEquity": 9900146,
+        "returnPct": -1,
+        "maxDrawdownPct": -16.12,
         "trades": 168,
-        "winRatePct": 40.5,
-        "avgNetPct": -0.45,
-        "avgInvestedPct": 29.6,
-        "skippedFull": 20,
-        "openAtEnd": 1
+        "winRatePct": 42.9,
+        "avgNetPct": -0.02,
+        "avgInvestedPct": 28.9,
+        "skippedFull": 22,
+        "openAtEnd": 2
       }
     }
   ],
   "benchmark": {
-    "returnPct": -10.8,
-    "maxDrawdownPct": -35.78
+    "returnPct": -12.4,
+    "maxDrawdownPct": -35.9
   }
 }
