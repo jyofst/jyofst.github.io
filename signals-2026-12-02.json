@@ -1,0 +1,86 @@
+[
+  {
+    "symbol": "028050.KS",
+    "name": "삼성E&A",
+    "market": "KOSPI",
+    "currency": "KRW",
+    "date": "2026-12-02",
+    "close": 61700,
+    "aligned": false,
+    "disparity20": 98.8,
+    "fromHighPct": -12.2,
+    "volRatio": 0.63,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "003490.KS",
+    "name": "대한항공",
+    "market": "KOSPI",
+    "currency": "KRW",
+    "date": "2026-12-02",
+    "close": 30950,
+    "aligned": false,
+    "disparity20": 99.6,
+    "fromHighPct": -6.1,
+    "volRatio": 0.78,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "302440.KS",
+    "name": "SK바이오사이언스",
+    "market": "KOSPI",
+    "currency": "KRW",
+    "date": "2026-12-02",
+    "close": 39000,
+    "aligned": true,
+    "disparity20": 99.9,
+    "fromHighPct": -9.2,
+    "volRatio": 0.64,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "020560.KS",
+    "name": "아시아나항공",
+    "market": "KOSPI",
+    "currency": "KRW",
+    "date": "2026-12-02",
+    "close": 8260,
+    "aligned": false,
+    "disparity20": 99,
+    "fromHighPct": -8.1,
+    "volRatio": 0.59,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  }
+]
