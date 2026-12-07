@@ -1,0 +1,107 @@
+[
+  {
+    "symbol": "003490.KS",
+    "name": "대한항공",
+    "market": "KOSPI",
+    "currency": "KRW",
+    "date": "2026-12-04",
+    "close": 30650,
+    "aligned": false,
+    "disparity20": 98.4,
+    "fromHighPct": -7,
+    "volRatio": 0.68,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "326030.KS",
+    "name": "SK바이오팜",
+    "market": "KOSPI",
+    "currency": "KRW",
+    "date": "2026-12-04",
+    "close": 90300,
+    "aligned": true,
+    "disparity20": 101.4,
+    "fromHighPct": -10.1,
+    "volRatio": 0.92,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "020560.KS",
+    "name": "아시아나항공",
+    "market": "KOSPI",
+    "currency": "KRW",
+    "date": "2026-12-04",
+    "close": 8250,
+    "aligned": false,
+    "disparity20": 98.6,
+    "fromHighPct": -8.2,
+    "volRatio": 0.63,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "232140.KQ",
+    "name": "와이씨",
+    "market": "KOSDAQ",
+    "currency": "KRW",
+    "date": "2026-12-04",
+    "close": 14200,
+    "aligned": true,
+    "disparity20": 102.4,
+    "fromHighPct": -14.8,
+    "volRatio": 0.84,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "251970.KQ",
+    "name": "펌텍코리아",
+    "market": "KOSDAQ",
+    "currency": "KRW",
+    "date": "2026-12-04",
+    "close": 77900,
+    "aligned": true,
+    "disparity20": 101.4,
+    "fromHighPct": -7.7,
+    "volRatio": 0.72,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  }
+]
