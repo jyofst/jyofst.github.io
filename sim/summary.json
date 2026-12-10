@@ -1,23 +1,23 @@
 {
-  "signals": 267,
-  "trades": 243,
-  "completeTrades": 143,
+  "signals": 268,
+  "trades": 244,
+  "completeTrades": 144,
   "skippedMaxPositions": 19,
   "winRatePct": 6.3,
   "avgGrossPct": 0.07,
   "avgNetPct": -0.93,
   "roundTripCostPct": 1,
   "startingCashUsd": 10000,
-  "endingCashUsd": 7845.73,
-  "totalPnlUsd": -2154.27,
+  "endingCashUsd": 7838.74,
+  "totalPnlUsd": -2161.26,
   "byReason": {
     "DATA_GAP": {
       "trades": 100,
       "pnlUsd": -984.72
     },
     "TIME": {
-      "trades": 140,
-      "pnlUsd": -1243.85
+      "trades": 141,
+      "pnlUsd": -1250.84
     },
     "TAKE_PROFIT": {
       "trades": 2,
@@ -34,8 +34,8 @@
       "pnlUsd": -544.09
     },
     "BONK": {
-      "trades": 104,
-      "pnlUsd": -968.33
+      "trades": 105,
+      "pnlUsd": -975.32
     },
     "WIF": {
       "trades": 70,
