@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T22:28:24.216Z",
+  "updatedAt": "2026-12-11T00:04:28.493Z",
   "scope": "market",
   "keyError": null,
   "failed": [],
@@ -64,14 +64,14 @@
       "currency": "KRW"
     },
     {
-      "symbol": "032830.KS",
-      "name": "삼성생명",
+      "symbol": "005380.KS",
+      "name": "현대차",
       "market": "KOSPI",
       "currency": "KRW"
     },
     {
-      "symbol": "005380.KS",
-      "name": "현대차",
+      "symbol": "032830.KS",
+      "name": "삼성생명",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -154,14 +154,20 @@
       "currency": "KRW"
     },
     {
+      "symbol": "316140.KS",
+      "name": "우리금융지주",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
       "symbol": "066570.KS",
       "name": "LG전자",
       "market": "KOSPI",
       "currency": "KRW"
     },
     {
-      "symbol": "316140.KS",
-      "name": "우리금융지주",
+      "symbol": "011200.KS",
+      "name": "HMM",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -178,20 +184,14 @@
       "currency": "KRW"
     },
     {
-      "symbol": "011200.KS",
-      "name": "HMM",
+      "symbol": "018260.KS",
+      "name": "삼성에스디에스",
       "market": "KOSPI",
       "currency": "KRW"
     },
     {
       "symbol": "138040.KS",
       "name": "메리츠금융지주",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "018260.KS",
-      "name": "삼성에스디에스",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -214,14 +214,14 @@
       "currency": "KRW"
     },
     {
-      "symbol": "009540.KS",
-      "name": "HD한국조선해양",
+      "symbol": "051910.KS",
+      "name": "LG화학",
       "market": "KOSPI",
       "currency": "KRW"
     },
     {
-      "symbol": "051910.KS",
-      "name": "LG화학",
+      "symbol": "009540.KS",
+      "name": "HD한국조선해양",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -244,8 +244,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "003670.KS",
-      "name": "포스코퓨처엠",
+      "symbol": "086280.KS",
+      "name": "현대글로비스",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -256,20 +256,14 @@
       "currency": "KRW"
     },
     {
+      "symbol": "003670.KS",
+      "name": "포스코퓨처엠",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
       "symbol": "042700.KS",
       "name": "한미반도체",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "086280.KS",
-      "name": "현대글로비스",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "017670.KS",
-      "name": "SK텔레콤",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -286,8 +280,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "010140.KS",
-      "name": "삼성중공업",
+      "symbol": "017670.KS",
+      "name": "SK텔레콤",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -298,14 +292,14 @@
       "currency": "KRW"
     },
     {
-      "symbol": "035720.KS",
-      "name": "카카오",
+      "symbol": "010140.KS",
+      "name": "삼성중공업",
       "market": "KOSPI",
       "currency": "KRW"
     },
     {
-      "symbol": "028050.KS",
-      "name": "삼성E&A",
+      "symbol": "035720.KS",
+      "name": "카카오",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -316,8 +310,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "267250.KS",
-      "name": "HD현대",
+      "symbol": "028050.KS",
+      "name": "삼성E&A",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -328,20 +322,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "003490.KS",
-      "name": "대한항공",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "005830.KS",
-      "name": "DB손해보험",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "030200.KS",
-      "name": "KT",
+      "symbol": "267250.KS",
+      "name": "HD현대",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -352,20 +334,38 @@
       "currency": "KRW"
     },
     {
+      "symbol": "030200.KS",
+      "name": "KT",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "005830.KS",
+      "name": "DB손해보험",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
       "symbol": "307950.KS",
       "name": "현대오토에버",
       "market": "KOSPI",
       "currency": "KRW"
     },
     {
-      "symbol": "278470.KS",
-      "name": "에이피알",
+      "symbol": "003490.KS",
+      "name": "대한항공",
       "market": "KOSPI",
       "currency": "KRW"
     },
     {
       "symbol": "323410.KS",
       "name": "카카오뱅크",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "278470.KS",
+      "name": "에이피알",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -382,14 +382,14 @@
       "currency": "KRW"
     },
     {
-      "symbol": "0126Z0.KS",
-      "name": "삼성에피스홀딩스",
+      "symbol": "003230.KS",
+      "name": "삼양식품",
       "market": "KOSPI",
       "currency": "KRW"
     },
     {
-      "symbol": "079550.KS",
-      "name": "LIG디펜스앤에어로스페이스",
+      "symbol": "0126Z0.KS",
+      "name": "삼성에피스홀딩스",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -400,20 +400,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "000150.KS",
-      "name": "두산",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "003230.KS",
-      "name": "삼양식품",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "000720.KS",
-      "name": "현대건설",
+      "symbol": "079550.KS",
+      "name": "LIG디펜스앤에어로스페이스",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -424,20 +412,26 @@
       "currency": "KRW"
     },
     {
-      "symbol": "443060.KS",
-      "name": "HD현대마린솔루션",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
       "symbol": "064400.KS",
       "name": "LG씨엔에스",
       "market": "KOSPI",
       "currency": "KRW"
     },
     {
-      "symbol": "071050.KS",
-      "name": "한국금융지주",
+      "symbol": "000150.KS",
+      "name": "두산",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "000720.KS",
+      "name": "현대건설",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "443060.KS",
+      "name": "HD현대마린솔루션",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -454,8 +448,32 @@
       "currency": "KRW"
     },
     {
+      "symbol": "071050.KS",
+      "name": "한국금융지주",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "161390.KS",
+      "name": "한국타이어앤테크놀로지",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
       "symbol": "000500.KS",
       "name": "가온전선",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "352820.KS",
+      "name": "하이브",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "021240.KS",
+      "name": "코웨이",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -472,32 +490,14 @@
       "currency": "KRW"
     },
     {
-      "symbol": "161390.KS",
-      "name": "한국타이어앤테크놀로지",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
       "symbol": "006260.KS",
       "name": "LS",
       "market": "KOSPI",
       "currency": "KRW"
     },
     {
-      "symbol": "352820.KS",
-      "name": "하이브",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
       "symbol": "016360.KS",
       "name": "삼성증권",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "021240.KS",
-      "name": "코웨이",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -520,8 +520,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "007660.KS",
-      "name": "이수페타시스",
+      "symbol": "128940.KS",
+      "name": "한미약품",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -532,8 +532,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "128940.KS",
-      "name": "한미약품",
+      "symbol": "007660.KS",
+      "name": "이수페타시스",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -562,8 +562,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "241560.KS",
-      "name": "두산밥캣",
+      "symbol": "271560.KS",
+      "name": "오리온",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -574,26 +574,20 @@
       "currency": "KRW"
     },
     {
-      "symbol": "271560.KS",
-      "name": "오리온",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "088980.KS",
-      "name": "맥쿼리인프라",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
       "symbol": "175330.KS",
       "name": "JB금융지주",
       "market": "KOSPI",
       "currency": "KRW"
     },
     {
-      "symbol": "001440.KS",
-      "name": "대한전선",
+      "symbol": "241560.KS",
+      "name": "두산밥캣",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "088980.KS",
+      "name": "맥쿼리인프라",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -616,14 +610,20 @@
       "currency": "KRW"
     },
     {
-      "symbol": "001040.KS",
-      "name": "CJ",
+      "symbol": "001440.KS",
+      "name": "대한전선",
       "market": "KOSPI",
       "currency": "KRW"
     },
     {
       "symbol": "012750.KS",
       "name": "에스원",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "001040.KS",
+      "name": "CJ",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -640,14 +640,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "267270.KS",
-      "name": "HD건설기계",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "022100.KS",
-      "name": "포스코DX",
+      "symbol": "008930.KS",
+      "name": "한미사이언스",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -658,26 +652,20 @@
       "currency": "KRW"
     },
     {
+      "symbol": "022100.KS",
+      "name": "포스코DX",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "267270.KS",
+      "name": "HD건설기계",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
       "symbol": "454910.KS",
       "name": "두산로보틱스",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "051900.KS",
-      "name": "LG생활건강",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "011790.KS",
-      "name": "SKC",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "018880.KS",
-      "name": "한온시스템",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -688,8 +676,26 @@
       "currency": "KRW"
     },
     {
-      "symbol": "008930.KS",
-      "name": "한미사이언스",
+      "symbol": "051900.KS",
+      "name": "LG생활건강",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "018880.KS",
+      "name": "한온시스템",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "011790.KS",
+      "name": "SKC",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "009420.KS",
+      "name": "한올바이오파마",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -706,26 +712,14 @@
       "currency": "KRW"
     },
     {
-      "symbol": "010060.KS",
-      "name": "OCI홀딩스",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "000990.KS",
-      "name": "DB하이텍",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "009420.KS",
-      "name": "한올바이오파마",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
       "symbol": "036460.KS",
       "name": "한국가스공사",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "010060.KS",
+      "name": "OCI홀딩스",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -736,8 +730,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "111770.KS",
-      "name": "영원무역",
+      "symbol": "000990.KS",
+      "name": "DB하이텍",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -748,14 +742,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "302440.KS",
-      "name": "SK바이오사이언스",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "103590.KS",
-      "name": "일진전기",
+      "symbol": "111770.KS",
+      "name": "영원무역",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -766,20 +754,32 @@
       "currency": "KRW"
     },
     {
-      "symbol": "035250.KS",
-      "name": "강원랜드",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
       "symbol": "028670.KS",
       "name": "팬오션",
       "market": "KOSPI",
       "currency": "KRW"
     },
     {
+      "symbol": "302440.KS",
+      "name": "SK바이오사이언스",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
       "symbol": "085620.KS",
       "name": "미래에셋생명",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "035250.KS",
+      "name": "강원랜드",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "103590.KS",
+      "name": "일진전기",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -796,6 +796,12 @@
       "currency": "KRW"
     },
     {
+      "symbol": "004990.KS",
+      "name": "롯데지주",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
       "symbol": "031210.KS",
       "name": "서울보증보험",
       "market": "KOSPI",
@@ -808,26 +814,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "004990.KS",
-      "name": "롯데지주",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
       "symbol": "457190.KS",
       "name": "이수스페셜티케미컬",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "139130.KS",
-      "name": "iM금융지주",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "004170.KS",
-      "name": "신세계",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -844,26 +832,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "007340.KS",
-      "name": "DN오토모티브",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "017800.KS",
-      "name": "현대엘리베이터",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "383220.KS",
-      "name": "F&F",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "011780.KS",
-      "name": "금호석유화학",
+      "symbol": "139130.KS",
+      "name": "iM금융지주",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -874,8 +844,32 @@
       "currency": "KRW"
     },
     {
-      "symbol": "023530.KS",
-      "name": "롯데쇼핑",
+      "symbol": "017800.KS",
+      "name": "현대엘리베이터",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "004170.KS",
+      "name": "신세계",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "007340.KS",
+      "name": "DN오토모티브",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "011780.KS",
+      "name": "금호석유화학",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "383220.KS",
+      "name": "F&F",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -886,14 +880,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "001720.KS",
-      "name": "신영증권",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "082740.KS",
-      "name": "한화엔진",
+      "symbol": "023530.KS",
+      "name": "롯데쇼핑",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -904,8 +892,26 @@
       "currency": "KRW"
     },
     {
+      "symbol": "489790.KS",
+      "name": "한화비전",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "001720.KS",
+      "name": "신영증권",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
       "symbol": "003690.KS",
       "name": "코리안리",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "082740.KS",
+      "name": "한화엔진",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -922,8 +928,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "489790.KS",
-      "name": "한화비전",
+      "symbol": "004370.KS",
+      "name": "농심",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -940,14 +946,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "004370.KS",
-      "name": "농심",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "014680.KS",
-      "name": "한솔케미칼",
+      "symbol": "089860.KS",
+      "name": "롯데렌탈",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -958,14 +958,14 @@
       "currency": "KRW"
     },
     {
-      "symbol": "089860.KS",
-      "name": "롯데렌탈",
+      "symbol": "014680.KS",
+      "name": "한솔케미칼",
       "market": "KOSPI",
       "currency": "KRW"
     },
     {
-      "symbol": "181710.KS",
-      "name": "NHN",
+      "symbol": "005850.KS",
+      "name": "에스엘",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -982,20 +982,14 @@
       "currency": "KRW"
     },
     {
-      "symbol": "005850.KS",
-      "name": "에스엘",
+      "symbol": "181710.KS",
+      "name": "NHN",
       "market": "KOSPI",
       "currency": "KRW"
     },
     {
       "symbol": "139480.KS",
       "name": "이마트",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "336260.KS",
-      "name": "두산퓨얼셀",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -1012,8 +1006,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "281820.KS",
-      "name": "케이씨텍",
+      "symbol": "336260.KS",
+      "name": "두산퓨얼셀",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -1030,20 +1024,20 @@
       "currency": "KRW"
     },
     {
-      "symbol": "069960.KS",
-      "name": "현대백화점",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "204320.KS",
-      "name": "HL만도",
+      "symbol": "281820.KS",
+      "name": "케이씨텍",
       "market": "KOSPI",
       "currency": "KRW"
     },
     {
       "symbol": "007070.KS",
       "name": "GS리테일",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "204320.KS",
+      "name": "HL만도",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -1060,14 +1054,20 @@
       "currency": "KRW"
     },
     {
+      "symbol": "069960.KS",
+      "name": "현대백화점",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
       "symbol": "020560.KS",
       "name": "아시아나항공",
       "market": "KOSPI",
       "currency": "KRW"
     },
     {
-      "symbol": "000120.KS",
-      "name": "CJ대한통운",
+      "symbol": "462870.KS",
+      "name": "시프트업",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -1078,8 +1078,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "462870.KS",
-      "name": "시프트업",
+      "symbol": "000120.KS",
+      "name": "CJ대한통운",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -1102,14 +1102,14 @@
       "currency": "KRW"
     },
     {
-      "symbol": "103140.KS",
-      "name": "풍산",
+      "symbol": "006040.KS",
+      "name": "동원산업",
       "market": "KOSPI",
       "currency": "KRW"
     },
     {
-      "symbol": "006040.KS",
-      "name": "동원산업",
+      "symbol": "103140.KS",
+      "name": "풍산",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -1120,26 +1120,26 @@
       "currency": "KRW"
     },
     {
-      "symbol": "439260.KS",
-      "name": "대한조선",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
       "symbol": "395400.KS",
       "name": "SK리츠",
       "market": "KOSPI",
       "currency": "KRW"
     },
     {
-      "symbol": "006280.KS",
-      "name": "녹십자",
+      "symbol": "439260.KS",
+      "name": "대한조선",
       "market": "KOSPI",
       "currency": "KRW"
     },
     {
       "symbol": "073240.KS",
       "name": "금호타이어",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "006280.KS",
+      "name": "녹십자",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -1156,14 +1156,20 @@
       "currency": "KRW"
     },
     {
+      "symbol": "001120.KS",
+      "name": "LX인터내셔널",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
       "symbol": "001430.KS",
       "name": "세아베스틸지주",
       "market": "KOSPI",
       "currency": "KRW"
     },
     {
-      "symbol": "001120.KS",
-      "name": "LX인터내셔널",
+      "symbol": "280360.KS",
+      "name": "롯데웰푸드",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -1180,18 +1186,6 @@
       "currency": "KRW"
     },
     {
-      "symbol": "280360.KS",
-      "name": "롯데웰푸드",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "229640.KS",
-      "name": "LS에코에너지",
-      "market": "KOSPI",
-      "currency": "KRW"
-    },
-    {
       "symbol": "192080.KS",
       "name": "더블유게임즈",
       "market": "KOSPI",
@@ -1204,8 +1198,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "300720.KS",
-      "name": "한일시멘트",
+      "symbol": "229640.KS",
+      "name": "LS에코에너지",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -1216,8 +1210,14 @@
       "currency": "KRW"
     },
     {
-      "symbol": "001740.KS",
-      "name": "SK네트웍스",
+      "symbol": "300720.KS",
+      "name": "한일시멘트",
+      "market": "KOSPI",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "005070.KS",
+      "name": "코스모신소재",
       "market": "KOSPI",
       "currency": "KRW"
     },
@@ -1234,14 +1234,14 @@
       "currency": "KRW"
     },
     {
-      "symbol": "086520.KQ",
-      "name": "에코프로",
+      "symbol": "277810.KQ",
+      "name": "레인보우로보틱스",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
     {
-      "symbol": "277810.KQ",
-      "name": "레인보우로보틱스",
+      "symbol": "086520.KQ",
+      "name": "에코프로",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1258,14 +1258,14 @@
       "currency": "KRW"
     },
     {
-      "symbol": "222800.KQ",
-      "name": "심텍",
+      "symbol": "108490.KQ",
+      "name": "로보티즈",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
     {
-      "symbol": "108490.KQ",
-      "name": "로보티즈",
+      "symbol": "222800.KQ",
+      "name": "심텍",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1324,32 +1324,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "095340.KQ",
-      "name": "ISC",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "141080.KQ",
-      "name": "리가켐바이오",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
       "symbol": "145020.KQ",
       "name": "휴젤",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "319660.KQ",
-      "name": "피에스케이",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "010170.KQ",
-      "name": "대한광통신",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1366,20 +1342,50 @@
       "currency": "KRW"
     },
     {
+      "symbol": "095340.KQ",
+      "name": "ISC",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "141080.KQ",
+      "name": "리가켐바이오",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "010170.KQ",
+      "name": "대한광통신",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "319660.KQ",
+      "name": "피에스케이",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
       "symbol": "058610.KQ",
       "name": "에스피지",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
     {
-      "symbol": "053800.KQ",
-      "name": "안랩",
+      "symbol": "319400.KQ",
+      "name": "현대무벡스",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
     {
-      "symbol": "319400.KQ",
-      "name": "현대무벡스",
+      "symbol": "437730.KQ",
+      "name": "삼현",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "053800.KQ",
+      "name": "안랩",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1396,6 +1402,12 @@
       "currency": "KRW"
     },
     {
+      "symbol": "140410.KQ",
+      "name": "메지온",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
       "symbol": "064760.KQ",
       "name": "티씨케이",
       "market": "KOSDAQ",
@@ -1408,26 +1420,14 @@
       "currency": "KRW"
     },
     {
-      "symbol": "437730.KQ",
-      "name": "삼현",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "140410.KQ",
-      "name": "메지온",
+      "symbol": "257720.KQ",
+      "name": "실리콘투",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
     {
       "symbol": "178320.KQ",
       "name": "서진시스템",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "257720.KQ",
-      "name": "실리콘투",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1444,26 +1444,14 @@
       "currency": "KRW"
     },
     {
-      "symbol": "218410.KQ",
-      "name": "RFHIC",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "347850.KQ",
-      "name": "디앤디파마텍",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
       "symbol": "068760.KQ",
       "name": "셀트리온제약",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
     {
-      "symbol": "084370.KQ",
-      "name": "유진테크",
+      "symbol": "218410.KQ",
+      "name": "RFHIC",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1474,8 +1462,14 @@
       "currency": "KRW"
     },
     {
-      "symbol": "087010.KQ",
-      "name": "펩트론",
+      "symbol": "084370.KQ",
+      "name": "유진테크",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "347850.KQ",
+      "name": "디앤디파마텍",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1492,20 +1486,26 @@
       "currency": "KRW"
     },
     {
-      "symbol": "098460.KQ",
-      "name": "고영",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
       "symbol": "035900.KQ",
       "name": "JYP Ent.",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
     {
+      "symbol": "087010.KQ",
+      "name": "펩트론",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
       "symbol": "078600.KQ",
       "name": "대주전자재료",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "098460.KQ",
+      "name": "고영",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1522,8 +1522,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "043260.KQ",
-      "name": "성호전자",
+      "symbol": "032820.KQ",
+      "name": "우리기술",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1534,14 +1534,14 @@
       "currency": "KRW"
     },
     {
-      "symbol": "032820.KQ",
-      "name": "우리기술",
+      "symbol": "003380.KQ",
+      "name": "하림지주",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
     {
-      "symbol": "003380.KQ",
-      "name": "하림지주",
+      "symbol": "043260.KQ",
+      "name": "성호전자",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1564,6 +1564,12 @@
       "currency": "KRW"
     },
     {
+      "symbol": "293490.KQ",
+      "name": "카카오게임즈",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
       "symbol": "007390.KQ",
       "name": "네이처셀",
       "market": "KOSDAQ",
@@ -1576,20 +1582,20 @@
       "currency": "KRW"
     },
     {
-      "symbol": "131970.KQ",
-      "name": "두산테스나",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
       "symbol": "290650.KQ",
       "name": "엘앤씨바이오",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
     {
-      "symbol": "293490.KQ",
-      "name": "카카오게임즈",
+      "symbol": "060370.KQ",
+      "name": "LS마린솔루션",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "131970.KQ",
+      "name": "두산테스나",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1606,20 +1612,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "060370.KQ",
-      "name": "LS마린솔루션",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
       "symbol": "089030.KQ",
       "name": "테크윙",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "0009K0.KQ",
-      "name": "에임드바이오",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1630,14 +1624,14 @@
       "currency": "KRW"
     },
     {
-      "symbol": "039200.KQ",
-      "name": "오스코텍",
+      "symbol": "491000.KQ",
+      "name": "리브스메드",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
     {
-      "symbol": "491000.KQ",
-      "name": "리브스메드",
+      "symbol": "0009K0.KQ",
+      "name": "에임드바이오",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1648,8 +1642,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "083650.KQ",
-      "name": "비에이치아이",
+      "symbol": "039200.KQ",
+      "name": "오스코텍",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1662,6 +1656,12 @@
     {
       "symbol": "328130.KQ",
       "name": "루닛",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "083650.KQ",
+      "name": "비에이치아이",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1696,26 +1696,14 @@
       "currency": "KRW"
     },
     {
-      "symbol": "056190.KQ",
-      "name": "SFA",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
       "symbol": "420770.KQ",
       "name": "기가비스",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
     {
-      "symbol": "032500.KQ",
-      "name": "케이엠더블유",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "089970.KQ",
-      "name": "브이엠",
+      "symbol": "056190.KQ",
+      "name": "SFA",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1726,20 +1714,14 @@
       "currency": "KRW"
     },
     {
-      "symbol": "100790.KQ",
-      "name": "미래에셋벤처투자",
+      "symbol": "089970.KQ",
+      "name": "브이엠",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
     {
       "symbol": "204270.KQ",
       "name": "제이앤티씨",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "356680.KQ",
-      "name": "엑스게이트",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1756,8 +1738,14 @@
       "currency": "KRW"
     },
     {
-      "symbol": "121600.KQ",
-      "name": "나노신소재",
+      "symbol": "100790.KQ",
+      "name": "미래에셋벤처투자",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "032500.KQ",
+      "name": "케이엠더블유",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1774,6 +1762,36 @@
       "currency": "KRW"
     },
     {
+      "symbol": "950160.KQ",
+      "name": "코오롱티슈진",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "121600.KQ",
+      "name": "나노신소재",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "083450.KQ",
+      "name": "GST",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "093320.KQ",
+      "name": "케이아이엔엑스",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "253450.KQ",
+      "name": "스튜디오드래곤",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
       "symbol": "281740.KQ",
       "name": "레이크머티리얼즈",
       "market": "KOSDAQ",
@@ -1782,12 +1800,6 @@
     {
       "symbol": "295310.KQ",
       "name": "에이치브이엠",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "253450.KQ",
-      "name": "스튜디오드래곤",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1804,26 +1816,26 @@
       "currency": "KRW"
     },
     {
-      "symbol": "093320.KQ",
-      "name": "케이아이엔엑스",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
       "symbol": "166090.KQ",
       "name": "하나머티리얼즈",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
     {
-      "symbol": "083450.KQ",
-      "name": "GST",
+      "symbol": "183300.KQ",
+      "name": "코미코",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
     {
-      "symbol": "183300.KQ",
-      "name": "코미코",
+      "symbol": "356680.KQ",
+      "name": "엑스게이트",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "466100.KQ",
+      "name": "클로봇",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1840,20 +1852,20 @@
       "currency": "KRW"
     },
     {
+      "symbol": "468530.KQ",
+      "name": "프로티나",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "445680.KQ",
+      "name": "큐리옥스바이오시스템즈",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
       "symbol": "252990.KQ",
       "name": "샘씨엔에스",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "036830.KQ",
-      "name": "솔브레인홀딩스",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "092870.KQ",
-      "name": "엑시콘",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1870,50 +1882,14 @@
       "currency": "KRW"
     },
     {
-      "symbol": "101490.KQ",
-      "name": "에스앤에스텍",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "445680.KQ",
-      "name": "큐리옥스바이오시스템즈",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "085660.KQ",
-      "name": "차바이오텍",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "466100.KQ",
-      "name": "클로봇",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
       "symbol": "171090.KQ",
       "name": "선익시스템",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
     {
-      "symbol": "950160.KQ",
-      "name": "코오롱티슈진",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "032190.KQ",
-      "name": "다우데이타",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "417200.KQ",
-      "name": "LS머트리얼즈",
+      "symbol": "036830.KQ",
+      "name": "솔브레인홀딩스",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1924,26 +1900,26 @@
       "currency": "KRW"
     },
     {
-      "symbol": "074600.KQ",
-      "name": "원익QnC",
+      "symbol": "092870.KQ",
+      "name": "엑시콘",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
     {
-      "symbol": "468530.KQ",
-      "name": "프로티나",
+      "symbol": "032190.KQ",
+      "name": "다우데이타",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
     {
-      "symbol": "458870.KQ",
-      "name": "씨어스",
+      "symbol": "085660.KQ",
+      "name": "차바이오텍",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
     {
-      "symbol": "048410.KQ",
-      "name": "현대바이오",
+      "symbol": "101490.KQ",
+      "name": "에스앤에스텍",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1954,26 +1930,32 @@
       "currency": "KRW"
     },
     {
+      "symbol": "417200.KQ",
+      "name": "LS머트리얼즈",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "458870.KQ",
+      "name": "씨어스",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "074600.KQ",
+      "name": "원익QnC",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "041960.KQ",
+      "name": "코미팜",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
       "symbol": "189300.KQ",
       "name": "인텔리안테크",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "102710.KQ",
-      "name": "이엔에프테크놀로지",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "358570.KQ",
-      "name": "지아이이노베이션",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "079940.KQ",
-      "name": "가비아",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -1984,8 +1966,32 @@
       "currency": "KRW"
     },
     {
-      "symbol": "033790.KQ",
-      "name": "피노",
+      "symbol": "425420.KQ",
+      "name": "티에프이",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "102710.KQ",
+      "name": "이엔에프테크놀로지",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "079940.KQ",
+      "name": "가비아",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "358570.KQ",
+      "name": "지아이이노베이션",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "048410.KQ",
+      "name": "현대바이오",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -2002,20 +2008,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "137400.KQ",
-      "name": "피엔티",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "041960.KQ",
-      "name": "코미팜",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "059090.KQ",
-      "name": "미코",
+      "symbol": "033790.KQ",
+      "name": "피노",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -2026,8 +2020,20 @@
       "currency": "KRW"
     },
     {
+      "symbol": "137400.KQ",
+      "name": "피엔티",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
       "symbol": "053610.KQ",
       "name": "프로텍",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "059090.KQ",
+      "name": "미코",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -2038,68 +2044,8 @@
       "currency": "KRW"
     },
     {
-      "symbol": "425420.KQ",
-      "name": "티에프이",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "041830.KQ",
-      "name": "인바디",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "161580.KQ",
-      "name": "필옵틱스",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "050890.KQ",
-      "name": "쏠리드",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
       "symbol": "263860.KQ",
       "name": "지니언스",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "023160.KQ",
-      "name": "태광",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "036810.KQ",
-      "name": "에프에스티",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "290550.KQ",
-      "name": "디케이티",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "476060.KQ",
-      "name": "온코닉테라퓨틱스",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "052400.KQ",
-      "name": "코나아이",
-      "market": "KOSDAQ",
-      "currency": "KRW"
-    },
-    {
-      "symbol": "0158S0.KQ",
-      "name": "엘리스",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
@@ -2110,14 +2056,68 @@
       "currency": "KRW"
     },
     {
-      "symbol": "222080.KQ",
-      "name": "SFA넥셀",
+      "symbol": "161580.KQ",
+      "name": "필옵틱스",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "023160.KQ",
+      "name": "태광",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "041830.KQ",
+      "name": "인바디",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "036810.KQ",
+      "name": "에프에스티",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "0158S0.KQ",
+      "name": "엘리스",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "052400.KQ",
+      "name": "코나아이",
       "market": "KOSDAQ",
       "currency": "KRW"
     },
     {
       "symbol": "014620.KQ",
       "name": "성광벤드",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "476060.KQ",
+      "name": "온코닉테라퓨틱스",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "290550.KQ",
+      "name": "디케이티",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "050890.KQ",
+      "name": "쏠리드",
+      "market": "KOSDAQ",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "222080.KQ",
+      "name": "SFA넥셀",
       "market": "KOSDAQ",
       "currency": "KRW"
     }
