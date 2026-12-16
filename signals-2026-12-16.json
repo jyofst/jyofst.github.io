@@ -1,0 +1,275 @@
+[
+  {
+    "symbol": "0126Z0.KS",
+    "name": "삼성에피스홀딩스",
+    "market": "KOSPI",
+    "currency": "KRW",
+    "date": "2026-12-15",
+    "close": 368000,
+    "aligned": true,
+    "disparity20": 100.5,
+    "fromHighPct": -8,
+    "volRatio": 0.75,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "090430.KS",
+    "name": "아모레퍼시픽",
+    "market": "KOSPI",
+    "currency": "KRW",
+    "date": "2026-12-15",
+    "close": 141600,
+    "aligned": true,
+    "disparity20": 100.2,
+    "fromHighPct": -7.3,
+    "volRatio": 0.75,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "326030.KS",
+    "name": "SK바이오팜",
+    "market": "KOSPI",
+    "currency": "KRW",
+    "date": "2026-12-15",
+    "close": 87100,
+    "aligned": false,
+    "disparity20": 97.2,
+    "fromHighPct": -13.3,
+    "volRatio": 0.5,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "001040.KS",
+    "name": "CJ",
+    "market": "KOSPI",
+    "currency": "KRW",
+    "date": "2026-12-15",
+    "close": 125700,
+    "aligned": true,
+    "disparity20": 98.5,
+    "fromHighPct": -14.2,
+    "volRatio": 0.9,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "302440.KS",
+    "name": "SK바이오사이언스",
+    "market": "KOSPI",
+    "currency": "KRW",
+    "date": "2026-12-15",
+    "close": 37750,
+    "aligned": false,
+    "disparity20": 97.4,
+    "fromHighPct": -8.2,
+    "volRatio": 0.91,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "294870.KS",
+    "name": "IPARK현대산업개발",
+    "market": "KOSPI",
+    "currency": "KRW",
+    "date": "2026-12-15",
+    "close": 24550,
+    "aligned": true,
+    "disparity20": 100.7,
+    "fromHighPct": -6.5,
+    "volRatio": 0.64,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "041510.KQ",
+    "name": "에스엠",
+    "market": "KOSDAQ",
+    "currency": "KRW",
+    "date": "2026-12-15",
+    "close": 94200,
+    "aligned": false,
+    "disparity20": 99.8,
+    "fromHighPct": -10.5,
+    "volRatio": 0.41,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "035900.KQ",
+    "name": "JYP Ent.",
+    "market": "KOSDAQ",
+    "currency": "KRW",
+    "date": "2026-12-15",
+    "close": 47600,
+    "aligned": false,
+    "disparity20": 99,
+    "fromHighPct": -10.5,
+    "volRatio": 0.3,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "293490.KQ",
+    "name": "카카오게임즈",
+    "market": "KOSDAQ",
+    "currency": "KRW",
+    "date": "2026-12-15",
+    "close": 12930,
+    "aligned": true,
+    "disparity20": 102.2,
+    "fromHighPct": -6.4,
+    "volRatio": 0.72,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "232140.KQ",
+    "name": "와이씨",
+    "market": "KOSDAQ",
+    "currency": "KRW",
+    "date": "2026-12-15",
+    "close": 14640,
+    "aligned": false,
+    "disparity20": 100.9,
+    "fromHighPct": -12.1,
+    "volRatio": 0.63,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "251970.KQ",
+    "name": "펌텍코리아",
+    "market": "KOSDAQ",
+    "currency": "KRW",
+    "date": "2026-12-15",
+    "close": 78100,
+    "aligned": false,
+    "disparity20": 100,
+    "fromHighPct": -7.5,
+    "volRatio": 0.81,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "092870.KQ",
+    "name": "엑시콘",
+    "market": "KOSDAQ",
+    "currency": "KRW",
+    "date": "2026-12-15",
+    "close": 57600,
+    "aligned": true,
+    "disparity20": 102.1,
+    "fromHighPct": -22.9,
+    "volRatio": 0.92,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "048410.KQ",
+    "name": "현대바이오",
+    "market": "KOSDAQ",
+    "currency": "KRW",
+    "date": "2026-12-15",
+    "close": 6520,
+    "aligned": true,
+    "disparity20": 99.3,
+    "fromHighPct": -12.2,
+    "volRatio": 0.86,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  }
+]
