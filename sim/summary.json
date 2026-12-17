@@ -1,5 +1,5 @@
 {
-  "signals": 281,
+  "signals": 282,
   "trades": 257,
   "completeTrades": 152,
   "skippedMaxPositions": 19,
@@ -12,8 +12,8 @@
   "totalPnlUsd": -2270.99,
   "byReason": {
     "DATA_GAP": {
-      "trades": 104,
-      "pnlUsd": -1020.75
+      "trades": 105,
+      "pnlUsd": -1024.49
     },
     "TIME": {
       "trades": 149,
@@ -26,10 +26,6 @@
     "STOP_LOSS": {
       "trades": 1,
       "pnlUsd": -87
-    },
-    "DATA_END": {
-      "trades": 1,
-      "pnlUsd": -3.74
     }
   },
   "bySymbol": {
