@@ -1,1 +1,212 @@
-[]
+[
+  {
+    "symbol": "068270.KS",
+    "name": "셀트리온",
+    "market": "KOSPI",
+    "currency": "KRW",
+    "date": "2026-12-17",
+    "close": 213500,
+    "aligned": false,
+    "disparity20": 98.3,
+    "fromHighPct": -6.2,
+    "volRatio": 0.95,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "009420.KS",
+    "name": "한올바이오파마",
+    "market": "KOSPI",
+    "currency": "KRW",
+    "date": "2026-12-17",
+    "close": 61800,
+    "aligned": true,
+    "disparity20": 102.9,
+    "fromHighPct": -9.8,
+    "volRatio": 0.84,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "097950.KS",
+    "name": "CJ제일제당",
+    "market": "KOSPI",
+    "currency": "KRW",
+    "date": "2026-12-17",
+    "close": 181900,
+    "aligned": false,
+    "disparity20": 97.3,
+    "fromHighPct": -6.8,
+    "volRatio": 0.74,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "007810.KS",
+    "name": "코리아써키트",
+    "market": "KOSPI",
+    "currency": "KRW",
+    "date": "2026-12-17",
+    "close": 77300,
+    "aligned": false,
+    "disparity20": 98.7,
+    "fromHighPct": -22.7,
+    "volRatio": 0.57,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "030530.KQ",
+    "name": "원익홀딩스",
+    "market": "KOSDAQ",
+    "currency": "KRW",
+    "date": "2026-12-17",
+    "close": 30500,
+    "aligned": true,
+    "disparity20": 99.9,
+    "fromHighPct": -17.2,
+    "volRatio": 0.64,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "010170.KQ",
+    "name": "대한광통신",
+    "market": "KOSDAQ",
+    "currency": "KRW",
+    "date": "2026-12-17",
+    "close": 15010,
+    "aligned": true,
+    "disparity20": 102,
+    "fromHighPct": -14.2,
+    "volRatio": 0.9,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "068760.KQ",
+    "name": "셀트리온제약",
+    "market": "KOSDAQ",
+    "currency": "KRW",
+    "date": "2026-12-17",
+    "close": 40300,
+    "aligned": false,
+    "disparity20": 97.7,
+    "fromHighPct": -8.4,
+    "volRatio": 0.73,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "950260.KQ",
+    "name": "인제니아테라퓨틱스(Reg.S)",
+    "market": "KOSDAQ",
+    "currency": "KRW",
+    "date": "2026-12-17",
+    "close": 29000,
+    "aligned": true,
+    "disparity20": 100.5,
+    "fromHighPct": -12.4,
+    "volRatio": 0.63,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "003380.KQ",
+    "name": "하림지주",
+    "market": "KOSDAQ",
+    "currency": "KRW",
+    "date": "2026-12-17",
+    "close": 11770,
+    "aligned": true,
+    "disparity20": 101.5,
+    "fromHighPct": -14.9,
+    "volRatio": 0.86,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  },
+  {
+    "symbol": "086450.KQ",
+    "name": "동국제약",
+    "market": "KOSDAQ",
+    "currency": "KRW",
+    "date": "2026-12-17",
+    "close": 27150,
+    "aligned": true,
+    "disparity20": 102.6,
+    "fromHighPct": -8,
+    "volRatio": 0.89,
+    "checks": {
+      "uptrend": true,
+      "nearMa20": true,
+      "pulledBack": true,
+      "volumeDryUp": true,
+      "liquidity": true
+    },
+    "failed": [],
+    "pass": true
+  }
+]
