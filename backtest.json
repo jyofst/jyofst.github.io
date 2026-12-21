@@ -6,61 +6,61 @@
     "takeProfitPct": 10,
     "maxHoldDays": 10
   },
-  "priceBreaks": 44,
+  "priceBreaks": 43,
   "signal": {
-    "trades": 749,
-    "winRatePct": 32.58,
-    "avgNetPct": -1.7,
+    "trades": 752,
+    "winRatePct": 32.71,
+    "avgNetPct": -1.71,
     "medianNetPct": -5.85
   },
   "baseline": {
-    "trades": 53126,
-    "winRatePct": 34.55,
-    "avgNetPct": -1.03,
-    "medianNetPct": -5.74
+    "trades": 52659,
+    "winRatePct": 34.37,
+    "avgNetPct": -1.06,
+    "medianNetPct": -5.75
   },
   "variants": [
     {
       "name": "기본 규칙",
       "stats": {
-        "trades": 749,
-        "winRatePct": 32.58,
-        "avgNetPct": -1.7,
+        "trades": 752,
+        "winRatePct": 32.71,
+        "avgNetPct": -1.71,
         "medianNetPct": -5.85
       }
     },
     {
       "name": "정배열 종목만",
       "stats": {
-        "trades": 498,
-        "winRatePct": 33.73,
-        "avgNetPct": -1.44,
-        "medianNetPct": -5.77
+        "trades": 504,
+        "winRatePct": 34.13,
+        "avgNetPct": -1.41,
+        "medianNetPct": -5.78
       }
     },
     {
       "name": "반등 양봉 확인 후",
       "stats": {
-        "trades": 429,
-        "winRatePct": 34.5,
-        "avgNetPct": -1.77,
-        "medianNetPct": -6.04
+        "trades": 428,
+        "winRatePct": 34.35,
+        "avgNetPct": -1.84,
+        "medianNetPct": -6.05
       }
     },
     {
       "name": "정배열 + 반등 양봉",
       "stats": {
-        "trades": 172,
-        "winRatePct": 41.86,
-        "avgNetPct": -0.57,
-        "medianNetPct": -5.7
+        "trades": 173,
+        "winRatePct": 42.2,
+        "avgNetPct": -0.54,
+        "medianNetPct": -5.76
       }
     },
     {
       "name": "거래량 감소 조건 제외",
       "stats": {
-        "trades": 1074,
-        "winRatePct": 31.56,
+        "trades": 1073,
+        "winRatePct": 31.69,
         "avgNetPct": -1.8,
         "medianNetPct": -5.95
       }
