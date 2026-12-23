@@ -8,8 +8,8 @@
       "정배열 + 반등 양봉"
     ]
   },
-  "startDate": "2026-04-21",
-  "endDate": "2026-12-22",
+  "startDate": "2026-04-22",
+  "endDate": "2026-12-23",
   "symbols": 3,
   "variants": [
     {
@@ -42,7 +42,7 @@
     }
   ],
   "benchmark": {
-    "returnPct": -6.99,
-    "maxDrawdownPct": -54.86
+    "returnPct": -7.75,
+    "maxDrawdownPct": -54.92
   }
 }
