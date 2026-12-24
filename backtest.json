@@ -14,9 +14,9 @@
     "medianNetPct": 10.52
   },
   "baseline": {
-    "trades": 813,
-    "winRatePct": 37.15,
-    "avgNetPct": -0.78,
+    "trades": 811,
+    "winRatePct": 36.99,
+    "avgNetPct": -0.85,
     "medianNetPct": -6.15
   },
   "variants": [
