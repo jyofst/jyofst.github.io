@@ -1,0 +1,1 @@
+{"type":"ENTRY_CANDIDATE","ts":"2027-01-02T00:50:35.220Z","symbol":"POPCAT","pair":"FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo","priceUsd":0.03066,"meanPrice":0.030144,"abovePct":1.71,"buyRatio":0.97,"checks":{"liquidity":true,"activity":true,"buyPressure":true,"momentumM5":true,"momentumH1":true,"aboveMean":true,"notChasing":true,"noRecentFlags":true},"failed":[],"pass":true}
